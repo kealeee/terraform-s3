@@ -1,0 +1,14 @@
+# Terraform working directory (provider binaries)
+.terraform/
+
+# State files - may contain secrets in plain text
+*.tfstate
+*.tfstate.*
+
+# Variable files - often contain credentials
+*.tfvars
+*.tfvars.json
+
+# Crash logs and plan outputs
+crash.log
+*.tfplan
